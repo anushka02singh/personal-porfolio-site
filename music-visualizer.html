@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Music Visualizer — Anushka Singh</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="A real-time, pitch-reactive music visualizer built with Next.js, React and p5.js.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<meta name="description" content="A web app that listens to your microphone, detects the musical note in real time and grows an animated generative flower for every note.">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
@@ -17,95 +17,70 @@
     <a class="nav-logo" href="index.html">A.</a>
     <ul class="nav-links">
       <li><a href="portfolio.html">All Projects</a></li>
+      <li><a href="index.html#lab">Design Lab</a></li>
       <li><a href="index.html#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-<main id="main">
-  <section class="case-hero">
-    <a class="back-link" href="portfolio.html">&larr; Back to Portfolio</a>
-    <span class="case-status">Course Project</span>
-    <h1>Music Visualizer: Real-Time Pitch-Reactive Art</h1>
+<main id="main" class="case-wrap">
+  <a class="back-link" href="portfolio.html">&larr; Back to Archive</a>
+  <span class="case-status done">Course Project</span>
+  <h1 class="case-title">Music Visualizer</h1>
+  <div class="chips"><div class="chip"><span>Role</span><b>Designer &amp; Developer</b></div><div class="chip"><span>Type</span><b>Generative web app</b></div><div class="chip"><span>Context</span><b>Web Programming course</b></div><div class="chip"><span>Stack</span><b>Next.js &middot; p5.js &middot; Web Audio</b></div></div>
 
-    <div class="case-meta">
-      <div class="case-meta-item">
-        <span class="case-meta-label">Role</span>
-        <span class="case-meta-value">Developer</span>
-      </div>
-      <div class="case-meta-item">
-        <span class="case-meta-label">Type</span>
-        <span class="case-meta-value">Interactive Web App</span>
-      </div>
-      <div class="case-meta-item">
-        <span class="case-meta-label">Timeline</span>
-        <span class="case-meta-value">2026</span>
-      </div>
-      <div class="case-meta-item">
-        <span class="case-meta-label">Tools</span>
-        <span class="case-meta-value">Next.js, React, p5.js, Web Audio API</span>
-      </div>
+  <div class="win">
+    <div class="win-bar">
+      <span class="win-title">music-visualizer.repo</span>
+      <span class="win-btns" aria-hidden="true"><i></i><i></i><i></i></span>
     </div>
-
-    <div class="case-banner thumb-7 photo-mv"></div>
-  </section>
-
-  <div class="case-body">
-    <div class="case-content">
-      <h2>Overview</h2>
-      <p>Music Visualizer is a Next.js and React app that listens to live microphone input, detects the musical note being played or sung, and draws an animated flower on a canvas for each note. Every flower's position is set by the note, and each one fades and shrinks over time, so the canvas keeps changing along with the sound.</p>
-
-      <h2>How It Works</h2>
-      <ul>
-        <li>The app asks for microphone access through the Web Audio API</li>
-        <li>The audio stream goes into a pitch-detection model that identifies the current note (C through B)</li>
-        <li>Each note is mapped to a horizontal position along a chromatic scale</li>
-        <li>A p5.js sketch draws a six-petal flower at that position, and the flower fades and shrinks until it disappears</li>
-      </ul>
-
-      <h2>What I Built</h2>
-      <ul>
-        <li>The React and Next.js app structure, including the page and the notes component</li>
-        <li>The logic that turns detected frequencies into notes and canvas positions</li>
-        <li>The p5.js rendering code, including petal geometry, color, and the fade and shrink animation</li>
-        <li>Real-time state for many animated elements at once, using <code>useState</code>, <code>useEffect</code>, and <code>useRef</code></li>
-      </ul>
-
-      <h2>Pitch Detection</h2>
-      <p>The original course version relied on a starter file from Professor Anselm Spoerri for Exercise 4 of my graduate Web Programming course at Rutgers. For the live version I wrote my own pitch detector using autocorrelation on the Web Audio API, so the app runs on any static host without model files. I tested it with a 440 Hz tone, and it correctly reports the note A.</p>
-
-      <h2>Try It</h2>
-      <p>Open the live demo and allow microphone access, then sing, whistle or play a note. The source code and setup steps are on GitHub.</p>
-      <p><a class="btn btn-primary" href="https://anushka02singh.github.io/music-visualizer/" target="_blank" rel="noopener">Open Live Demo &rarr;</a> <a class="btn btn-secondary" href="https://github.com/anushka02singh/music-visualizer" target="_blank" rel="noopener">View on GitHub</a></p>
+    <div class="win-address">
+      <span class="win-path">C:\ARCHIVE\MUSIC-VISUALIZER</span>
+      <span id="loadText">Loading&hellip;</span>
+      <span class="win-load" aria-hidden="true"><span></span></span>
     </div>
-
-    <aside class="case-sidebar">
-      <h3>Quick Facts</h3>
-      <dl>
-        <dt>Course</dt>
-        <dd>Web Programming, Rutgers</dd>
-        <dt>Input</dt>
-        <dd>Live microphone</dd>
-        <dt>Output</dt>
-        <dd>Animated canvas art</dd>
-        <dt>Stack</dt>
-        <dd>Next.js, React, p5.js</dd>
-      </dl>
-    </aside>
+    <div class="win-main">
+      <div class="win-left" data-tabs>
+        <div class="tabs" role="tablist"><button class="tab" role="tab" type="button" id="tab0" aria-controls="panel0" aria-selected="true" tabindex="0">01 Overview</button><button class="tab" role="tab" type="button" id="tab1" aria-controls="panel1" aria-selected="false" tabindex="-1">02 How It Works</button><button class="tab" role="tab" type="button" id="tab2" aria-controls="panel2" aria-selected="false" tabindex="-1">03 What I Built</button><button class="tab" role="tab" type="button" id="tab3" aria-controls="panel3" aria-selected="false" tabindex="-1">04 Credit &amp; Status</button></div>
+          <div class="panel is-active" role="tabpanel" id="panel0" aria-labelledby="tab0">
+            <h2>Overview</h2>
+            <p>A Next.js/React application that listens to live microphone input, detects the musical pitch being played or sung in real time, and renders animated generative flowers on a canvas. Each flower's position and appearance is driven by the detected note. I built it for an exercise in my graduate Web Programming course at Rutgers.</p>
+          </div>
+          <div class="panel" role="tabpanel" id="panel1" aria-labelledby="tab1">
+            <h2>How It Works</h2>
+            <ul><li>The app asks for microphone access through the Web Audio API</li><li>Live audio goes into a pitch-detection model that identifies the note (C through B)</li><li>Each note maps to a horizontal position along a chromatic scale</li><li>A p5.js sketch draws an animated flower at that position, which fades and shrinks over time to make a continuously evolving visualization</li></ul>
+          </div>
+          <div class="panel" role="tabpanel" id="panel2" aria-labelledby="tab2">
+            <h2>What I Built</h2>
+            <ul><li>The full React/Next.js application structure</li><li>All of the pitch-to-visual mapping logic, turning detected notes into canvas coordinates</li><li>The p5.js flower system: procedural petal geometry, color, and fade-and-decay animation</li><li>The Web Audio microphone stream wired into React state and lifecycle hooks (<code>useState</code>, <code>useEffect</code>, <code>useRef</code>)</li><li>Real-time state updates for many simultaneous animated elements</li></ul>
+          </div>
+          <div class="panel" role="tabpanel" id="panel3" aria-labelledby="tab3">
+            <h2>Credit &amp; Status</h2>
+            <p>The course version used pitch-detection starter code from the instructor. For the live version I wrote my own autocorrelation pitch detector on the Web Audio API, so the app now runs on GitHub Pages with no model files. The React components, canvas rendering, animation and note-to-visual mapping are my own work.</p>
+          </div>
+      </div>
+      <aside class="win-right">
+        <a class="case-banner-wrap" href="https://github.com/anushka02singh/music-visualizer" target="_blank" rel="noopener noreferrer"><div class="case-banner thumb-18 has-img"><img src="img/mv_live.png" alt="Screenshot of the Music Visualizer with colorful flowers for each detected note" loading="lazy" decoding="async"></div><div class="case-banner-caption">music visualizer, on GitHub</div><span class="visit">View on GitHub &#8599;</span></a>
+        <div class="props">
+          <h3>Quick Facts</h3>
+          <dl><dt>Framework</dt><dd>Next.js / React</dd><dt>Graphics</dt><dd>p5.js</dd><dt>Audio</dt><dd>Web Audio API</dd><dt>Pitch detection</dt><dd>My own autocorrelation detector (replaced the course starter code)</dd></dl>
+          <div class="props-actions"><a class="btn btn-primary" href="https://github.com/anushka02singh/music-visualizer" target="_blank" rel="noopener noreferrer">View on GitHub &#8599;</a><a class="btn btn-ghost" href="https://anushka02singh.github.io/music-visualizer/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a></div>
+        </div>
+      </aside>
+    </div>
   </div>
 
-  <section class="other-projects">
-    <div class="other-projects-inner">
-      <h2>More Projects</h2>
-      <a class="back-link" href="portfolio.html">&larr; View all projects</a>
-    </div>
-  </section>
+  <nav class="case-nav" aria-label="More projects">
+    <a class="prev" href="ui-components.html"><small>&larr; Previous file</small><strong>UI Components</strong></a>
+    <a class="all" href="portfolio.html"><small>Archive</small><strong>All projects</strong></a>
+    <a class="next" href="info-tech-term-project.html"><small>Next file &rarr;</small><strong>Info Tech Term Project</strong></a>
+  </nav>
 </main>
 
 <footer class="site-footer">
-  <p>&copy; <span id="year"></span> Anushka Singh. Built from scratch with HTML, CSS &amp; JavaScript.</p>
+  <p>&copy; <span id="year"></span> Anushka Singh.</p>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="script.js"></script>
 </body>
 </html>

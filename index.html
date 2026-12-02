@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Anushka Singh — Web Developer &amp; Designer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Anushka Singh — Web Developer & Designer. Portfolio, experience, and contact.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<meta name="description" content="Anushka Singh — Web Developer & Designer. A running archive of projects, experience, and contact.">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
@@ -22,7 +22,8 @@
     </button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#top">Home</a></li>
-      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="portfolio.html">Archive</a></li>
+      <li><a href="#lab">Design Lab</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -33,188 +34,396 @@
 
   <!-- HERO -->
   <section class="hero" id="top">
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow">Portfolio</p>
-        <h1>Hi, I'm<br><span class="accent">Anushka Singh</span></h1>
-        <p class="hero-role">Web Developer &amp; Designer</p>
-        <a class="btn btn-primary" href="portfolio.html">See my latest work &rarr;</a>
+    <div class="hero-copy">
+      <h1>Anushka<br><span class="accent">Singh.</span></h1>
+      <p class="hero-role">Web designer and developer, finishing a Master of Information in HCI at Rutgers. For the past few years I've built, rebuilt and kept accurate the websites for 20+ university departments, plus freelance clients since 2017. This site is my archive: every project filed like a photograph, with what I was handed, what I did, and where it stands now.</p>
+      <a class="btn btn-primary" href="portfolio.html">Open the Archive &rarr;</a>
+    </div>
+    <div class="hero-badge" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text><textPath href="#circ" textLength="490" lengthAdjust="spacing" xml:space="preserve">WEB DESIGN ✦ UI/UX ✦ HCI ✦ FRONT-END ✦ </textPath></text></svg>
+      <span class="badge-star">✦</span>
+    </div>
+    <span class="twinkle t1" aria-hidden="true">✦</span>
+    <span class="twinkle t2" aria-hidden="true">✧</span>
+    <span class="twinkle t3" aria-hidden="true">✦</span>
+  </section>
+
+  <!-- DARKROOM CLOTHESLINE — most recent work, hung up to dry -->
+  <div class="clothesline">
+    <div class="line"></div>
+    <div class="hangers">
+      <div class="hang h1">
+        <a class="hang-push" href="business-office-student-affairs.html" aria-label="Business Office of Student Affairs — business office, handed off">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="polaroid">
+            <div class="polaroid-photo thumb-9 has-img"><img src="img/business-office-student-affairs.jpg" alt="Screenshot of Business Office of Student Affairs" loading="lazy" decoding="async"></div>
+            <div class="polaroid-caption">business office, handed off</div>
+          </div>
+        </a>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="skyline">
-          <span style="--h:38%"></span>
-          <span style="--h:64%"></span>
-          <span style="--h:46%"></span>
-          <span style="--h:82%"></span>
-          <span style="--h:55%"></span>
-          <span style="--h:70%"></span>
-          <span style="--h:40%"></span>
-          <span style="--h:90%"></span>
-          <span style="--h:50%"></span>
-          <span style="--h:60%"></span>
-        </div>
-        <div class="skyline-glow"></div>
+      <div class="hang h2">
+        <a class="hang-push" href="rutgers-hr-site.html" aria-label="HR & Employment Resource Site — HR site, handed off">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="polaroid">
+            <div class="polaroid-photo thumb-8 has-img"><img src="img/rutgers-hr-site.jpg" alt="Screenshot of HR &amp; Employment Resource Site" loading="lazy" decoding="async"></div>
+            <div class="polaroid-caption">HR site, handed off</div>
+          </div>
+        </a>
+      </div>
+      <div class="hang h3">
+        <a class="hang-push" href="rutgers-club-website.html" aria-label="Rutgers Club Website — the club, handed off">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="polaroid">
+            <div class="polaroid-photo thumb-7 has-img"><img src="img/rutgers-club-website.jpg" alt="Screenshot of Rutgers Club Website" loading="lazy" decoding="async"></div>
+            <div class="polaroid-caption">the club, handed off</div>
+          </div>
+        </a>
       </div>
     </div>
-  </section>
+  </div>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>WEB DESIGN</span><i class="tstar"></i><span>UI/UX</span><i class="tstar"></i><span>HCI</span><i class="tstar"></i><span>DRUPAL</span><i class="tstar"></i><span>PANTHEON</span><i class="tstar"></i><span>GOOGLE ANALYTICS</span><i class="tstar"></i><span>HTML &amp; CSS</span><i class="tstar"></i><span>REACT</span><i class="tstar"></i><span>FIGMA</span><i class="tstar"></i><span>USER RESEARCH</span><i class="tstar"></i><span>WEB DESIGN</span><i class="tstar"></i><span>UI/UX</span><i class="tstar"></i><span>HCI</span><i class="tstar"></i><span>DRUPAL</span><i class="tstar"></i><span>PANTHEON</span><i class="tstar"></i><span>GOOGLE ANALYTICS</span><i class="tstar"></i><span>HTML &amp; CSS</span><i class="tstar"></i><span>REACT</span><i class="tstar"></i><span>FIGMA</span><i class="tstar"></i><span>USER RESEARCH</span><i class="tstar"></i><span>WEB DESIGN</span><i class="tstar"></i><span>UI/UX</span><i class="tstar"></i><span>HCI</span><i class="tstar"></i><span>DRUPAL</span><i class="tstar"></i><span>PANTHEON</span><i class="tstar"></i><span>GOOGLE ANALYTICS</span><i class="tstar"></i><span>HTML &amp; CSS</span><i class="tstar"></i><span>REACT</span><i class="tstar"></i><span>FIGMA</span><i class="tstar"></i><span>USER RESEARCH</span><i class="tstar"></i><span>WEB DESIGN</span><i class="tstar"></i><span>UI/UX</span><i class="tstar"></i><span>HCI</span><i class="tstar"></i><span>DRUPAL</span><i class="tstar"></i><span>PANTHEON</span><i class="tstar"></i><span>GOOGLE ANALYTICS</span><i class="tstar"></i><span>HTML &amp; CSS</span><i class="tstar"></i><span>REACT</span><i class="tstar"></i><span>FIGMA</span><i class="tstar"></i><span>USER RESEARCH</span><i class="tstar"></i></div></div>
 
   <!-- PORTFOLIO -->
   <section class="portfolio" id="portfolio">
     <div class="section-head">
-      <p class="eyebrow">Selected Work</p>
-      <h2>Portfolio</h2>
-      <p class="section-lede">A selection of web design and development projects — explore each to learn more about what I do.</p>
+      <h2>The Archive</h2>
+      <p class="section-lede">Ten web builds. Some are live, some are still waiting on approval, and one is still being built. Open any of them for the full story: what I was handed, what I actually did, and where it stands now.</p>
     </div>
 
     <div class="project-grid">
 
-      <a class="project-card-link" href="fellowship-project.html">
+      <a class="project-card-link" href="business-office-student-affairs.html">
         <article class="project-card">
-          <div class="project-thumb thumb-1"><span>Fellowship Project</span></div>
-          <h3>Fellowship Project</h3>
-          <p>UI/UX redesign completed during my Fellowship — research, wireframes, and a Figma prototype.</p>
+          <div class="project-thumb thumb-9 has-img"><img src="img/business-office-student-affairs.jpg" alt="Screenshot of Business Office of Student Affairs" loading="lazy" decoding="async"><span class="card-tag done">Handed off</span></div>
+          <h3>Business Office of Student Affairs</h3>
+          <p>A brand-new site for the office that supports every department's money questions — purchasing, accounting, budgets, reporting. Built in Drupal on Pantheon, then handed off to my supervisor.</p>
           <span class="card-cta">Read more &rarr;</span>
         </article>
       </a>
-
+      <a class="project-card-link" href="rutgers-hr-site.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-8 has-img"><img src="img/rutgers-hr-site.jpg" alt="Screenshot of HR &amp; Employment Resource Site" loading="lazy" decoding="async"><span class="card-tag done">Handed off</span></div>
+          <h3>HR &amp; Employment Resource Site</h3>
+          <p>Built a complete HR site from a simple Word document and an old page of buttons — rebuilt as a modern, simple, accessible site with its own look. Handed off to my supervisor.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="rutgers-club-website.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-7 has-img"><img src="img/rutgers-club-website.jpg" alt="Screenshot of Rutgers Club Website" loading="lazy" decoding="async"><span class="card-tag done">Handed off</span></div>
+          <h3>Rutgers Club Website</h3>
+          <p>An existing WordPress site moved to Drupal. The content had to transfer 1-to-1, so the fresh feel comes from new UI on top. Handed off to my supervisor.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="njhemhs-2027.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-10 has-img"><img src="img/njhemhs-2027.jpg" alt="Screenshot of NJ Higher Ed Mental Health Summit 2027" loading="lazy" decoding="async"><span class="card-tag live">Live</span></div>
+          <h3>NJ Higher Ed Mental Health Summit 2027</h3>
+          <p>The full website for a statewide, one-day mental health summit. Built from a confusing document, with a lot of back-and-forth with my supervisor.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="community-standards.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-11 has-img"><img src="img/community-standards.jpg" alt="Screenshot of Office of Community Standards" loading="lazy" decoding="async"><span class="card-tag live">Live</span></div>
+          <h3>Office of Community Standards</h3>
+          <p>An existing page turned into its own standalone site. Minimal direction and a request for something simple and quick, still unique and accessible.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
       <a class="project-card-link" href="rutgers-welcome-week.html">
         <article class="project-card">
-          <div class="project-thumb thumb-2"><span>Rutgers Welcome Week</span></div>
+          <div class="project-thumb thumb-2 has-img"><img src="img/rutgers-welcome-week.jpg" alt="Screenshot of Rutgers Welcome Week Website" loading="lazy" decoding="async"><span class="card-tag live">Live</span></div>
           <h3>Rutgers Welcome Week Website</h3>
-          <p>Homepage and section builds for Rutgers–New Brunswick's Welcome Week site.</p>
+          <p>The homepage and several key sections of Rutgers–New Brunswick's incoming-student resource hub. Live now.</p>
           <span class="card-cta">Read more &rarr;</span>
         </article>
       </a>
-
-      <a class="project-card-link" href="freelance-doctor-website.html">
-        <article class="project-card">
-          <div class="project-thumb thumb-3"><span>Freelance Doctor Site</span></div>
-          <h3>Freelance Doctor Website</h3>
-          <p>Custom-built website for a freelance client in the healthcare industry.</p>
-          <span class="card-cta">Read more &rarr;</span>
-        </article>
-      </a>
-
-      <a class="project-card-link" href="rutgers-residence-life.html">
-        <article class="project-card">
-          <div class="project-thumb thumb-4"><span>Residence Life</span></div>
-          <h3>Rutgers Residence Life Website</h3>
-          <p>Content and page design for Rutgers Residence Life department pages.</p>
-          <span class="card-cta">Read more &rarr;</span>
-        </article>
-      </a>
-
-      <a class="project-card-link" href="volunteer-website.html">
-        <article class="project-card">
-          <div class="project-thumb thumb-5"><span>Volunteer Site</span></div>
-          <h3>Volunteer Website</h3>
-          <p>Website management for a non-profit organization's volunteer program.</p>
-          <span class="card-cta">Read more &rarr;</span>
-        </article>
-      </a>
-
       <a class="project-card-link" href="rutgers-dining-website.html">
         <article class="project-card">
-          <div class="project-thumb thumb-6"><span>Rutgers Dining</span></div>
+          <div class="project-thumb thumb-6 has-img"><img src="img/rutgers-dining-website.jpg" alt="Screenshot of Rutgers Dining Website" loading="lazy" decoding="async"><span class="card-tag live">Live</span></div>
           <h3>Rutgers Dining Website</h3>
-          <p>Page design and content updates for Rutgers Dining Services.</p>
+          <p>Content management for Rutgers Dining Services — program updates, nutrition resources, accuracy checks. Live, and handed off to my supervisor.</p>
           <span class="card-cta">Read more &rarr;</span>
         </article>
       </a>
-
-      <a class="project-card-link" href="music-visualizer.html">
+      <a class="project-card-link" href="rutgers-residence-life.html">
         <article class="project-card">
-          <div class="project-thumb thumb-7 photo-mv"><span>Music Visualizer</span></div>
-          <h3>Music Visualizer</h3>
-          <p>A real-time app that turns microphone pitch into animated flowers, built with Next.js and p5.js.</p>
+          <div class="project-thumb thumb-4 has-img"><img src="img/rutgers-residence-life.jpg" alt="Screenshot of Rutgers Residence Life Website" loading="lazy" decoding="async"><span class="card-tag live">Live</span></div>
+          <h3>Rutgers Residence Life Website</h3>
+          <p>One of 20+ Rutgers Student Affairs sites I kept current — housing policy, staff directories, page restructuring. Live, and handed off to my supervisor.</p>
           <span class="card-cta">Read more &rarr;</span>
         </article>
       </a>
-
-      <a class="project-card-link" href="info-tech-term-project.html">
+      <a class="project-card-link" href="volunteer-website.html">
         <article class="project-card">
-          <div class="project-thumb thumb-8 photo-tp"><span>Meet-Cute</span></div>
-          <h3>Meet-Cute with Tech</h3>
-          <p>A multi-page responsive site with Bootstrap, JavaScript, PHP and a MySQL-backed survey.</p>
+          <div class="project-thumb thumb-5 has-img"><img src="img/volunteer-website.jpg" alt="Screenshot of Volunteer Website" loading="lazy" decoding="async"><span class="card-tag done">Concluded</span></div>
+          <h3>Volunteer Website</h3>
+          <p>Six months on a non-profit's team, constantly updating the site and working with everyone to keep events and information current. Concluded March 2025.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="freelance-doctor-website.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-3 has-img"><img src="img/freelance-doctor-website.jpg" alt="Screenshot of Freelance Doctor Website" loading="lazy" decoding="async"><span class="card-tag done">Freelance</span></div>
+          <h3>Freelance Doctor Website</h3>
+          <p>A custom-built site for a healthcare client, consultation through delivery — one of several freelance builds since 2017.</p>
           <span class="card-cta">Read more &rarr;</span>
         </article>
       </a>
 
     </div>
   </section>
+
+  <div class="divider div-edge" aria-hidden="true"><i></i></div>
+
+  <!-- DESIGN LAB -->
+  <section class="portfolio lab" id="lab">
+    <div class="section-head">
+      <h2>Design Lab</h2>
+      <p class="section-lede">Design and design-engineering work outside the client sites. The developed pieces come first, and the five test shots, the step before the picture, still being focused, are together at the bottom.</p>
+    </div>
+
+    <div class="lab-group">
+      <div class="project-grid">
+
+      <a class="project-card-link" href="peerconnect-prototype.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-12 has-img"><img src="img/peerconnect-prototype.jpg" alt="Screenshot of PeerConnect" loading="lazy" decoding="async"><span class="card-tag done">Prototype</span></div>
+          <h3>PeerConnect</h3>
+          <p>One app for everything academic: a mobile super-app for Rutgers students, with a home dashboard and a study hub. Researched, designed and prototyped end to end in Figma.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="fellowship-project.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-1 has-img"><img src="img/fellowship-project.jpg" alt="Screenshot of Fellowship Project: Redesigning Forest" loading="lazy" decoding="async"><span class="card-tag done">Fellowship</span></div>
+          <h3>Fellowship Project: Redesigning Forest</h3>
+          <p>My first end-to-end UX process — user research through a high-fidelity Figma prototype, redesigning a focus-timer app.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="cardflow.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-15 has-img"><img src="img/cardflow.jpg" alt="Screenshot of CardFlow" loading="lazy" decoding="async"><span class="card-tag done">Self-project</span></div>
+          <h3>CardFlow</h3>
+          <p>A budgeting dashboard that links credit cards, plans a student-loan payoff and recommends the best card for each spending category. An assisted project where I focused on the interface and design.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="ui-components.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-16 has-img"><img src="img/ui-components.jpg" alt="Screenshot of UI Component Library" loading="lazy" decoding="async"><span class="card-tag done">Components</span></div>
+          <h3>UI Component Library</h3>
+          <p>A small library of reusable components, link card, accordion and staff card, in plain HTML and CSS with shared design tokens and no JavaScript.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="music-visualizer.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-18 has-img"><img src="img/mv_live.png" alt="Screenshot of the Music Visualizer with colorful flowers for each detected note" loading="lazy" decoding="async"><span class="card-tag done">Creative code</span></div>
+          <h3>Music Visualizer</h3>
+          <p>A web app that listens to your microphone, detects the musical note in real time and grows an animated generative flower for every note.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+      <a class="project-card-link" href="info-tech-term-project.html">
+        <article class="project-card">
+          <div class="project-thumb thumb-19 has-img"><img src="img/meet-cute-with-tech.png" alt="Screenshot of the Meet-Cute with Tech home page" loading="lazy" decoding="async"><span class="card-tag done">Course project</span></div>
+          <h3>Meet-Cute with Tech</h3>
+          <p>A multi-page responsive site that pulls a whole semester together: Bootstrap, JavaScript, and a PHP and MySQL survey system, built front to back.</p>
+          <span class="card-cta">Read more &rarr;</span>
+        </article>
+      </a>
+
+      </div>
+    </div>
+
+    <div class="lab-group">
+      <div class="shot-row">
+
+      <a class="shot-link" href="cafe-paris-redesign.html">
+        <span class="shot-frame"><span class="shot-view"><span class="shot-img thumb-13"></span><span class="shot-corners"></span><span class="shot-focus"></span><span class="shot-hud tl">AF</span><span class="shot-hud tr"><i></i>REC</span><span class="shot-hud bl">FRAME 01</span><span class="shot-hud br">Not yet developed</span></span></span>
+        <span class="shot-meta"><span class="card-tag pitch">Pitched</span><h3>Cafe Paris Redesign</h3><p>A class assignment that turned into a freelance opportunity: a redesign for my favorite restaurant in Metuchen, pitched to the manager. Still waiting on their decision.</p><span class="card-cta">Read more &rarr;</span></span>
+      </a>
+      <a class="shot-link" href="craigslist-redesign.html">
+        <span class="shot-frame"><span class="shot-view"><span class="shot-img thumb-14"></span><span class="shot-corners"></span><span class="shot-focus"></span><span class="shot-hud tl">AF</span><span class="shot-hud tr"><i></i>REC</span><span class="shot-hud bl">FRAME 02</span><span class="shot-hud br">Not yet developed</span></span></span>
+        <span class="shot-meta"><span class="card-tag pitch">Self-project</span><h3>Craigslist Redesign</h3><p>A class assignment that I kept going as a self-project: a redesign of Craigslist, done in Figma.</p><span class="card-cta">Read more &rarr;</span></span>
+      </a>
+      <a class="shot-link" href="insta-stories-redesign.html">
+        <span class="shot-frame"><span class="shot-view"><span class="shot-img thumb-17"></span><span class="shot-corners"></span><span class="shot-focus"></span><span class="shot-hud tl">AF</span><span class="shot-hud tr"><i></i>REC</span><span class="shot-hud bl">FRAME 03</span><span class="shot-hud br">Not yet developed</span></span></span>
+        <span class="shot-meta"><span class="card-tag pitch">Redesign</span><h3>Instagram Stories Redesign</h3><p>A class assignment where I revamped Instagram Stories, designed and prototyped in Figma.</p><span class="card-cta">Read more &rarr;</span></span>
+      </a>
+      <a class="shot-link" href="rec2go-ai-redesign.html">
+        <span class="shot-frame"><span class="shot-view"><span class="shot-img thumb-20"></span><span class="shot-corners"></span><span class="shot-focus"></span><span class="shot-hud tl">AF</span><span class="shot-hud tr"><i></i>REC</span><span class="shot-hud bl">FRAME 04</span><span class="shot-hud br">Not yet developed</span></span></span>
+        <span class="shot-meta"><span class="card-tag wip">In progress</span><h3>Rec2Go Redesign: AI Wireframing &amp; Critique</h3><p>Redesigning the Rutgers Rec2Go app, starting with a critique of what AI tools generate for it. The final piece will be a full Figma prototype. In progress.</p><span class="card-cta">Read more &rarr;</span></span>
+      </a>
+      <a class="shot-link" href="zingers.html">
+        <span class="shot-frame"><span class="shot-view"><span class="shot-img thumb-21"></span><span class="shot-corners"></span><span class="shot-focus"></span><span class="shot-hud tl">AF</span><span class="shot-hud tr"><i></i>REC</span><span class="shot-hud bl">FRAME 05</span><span class="shot-hud br">Not yet developed</span></span></span>
+        <span class="shot-meta"><span class="card-tag wip">In progress</span><h3>Zingers</h3><p>A new social media app idea: turn the TikTok comment section, where the funniest content often lives, into an app of its own. In progress.</p><span class="card-cta">Read more &rarr;</span></span>
+      </a>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider div-ruler" aria-hidden="true"><i></i></div>
 
   <!-- EXPERIENCE -->
   <section class="experience" id="experience">
     <div class="section-head">
-      <p class="eyebrow">Career So Far</p>
       <h2>Experience</h2>
+      <p class="section-lede">A roll of film, six frames, newest first. Drag the film, use the arrows, or click a frame to pull the print.</p>
     </div>
 
-    <ol class="timeline">
-      <li class="timeline-item">
-        <span class="timeline-date">2025&ndash;Present</span>
-        <h3>Web Design Intern Manager</h3>
-        <p>Student Affairs, Rutgers University — manager for undergraduate interns.</p>
+    <div class="roll" id="roll">
+      <div class="rig">
+        <div class="spool" aria-hidden="true">
+          <svg id="spool" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" class="sp-o"/><circle cx="42" cy="42" r="30" class="sp-m"/><circle cx="42" cy="42" r="12" class="sp-h"/><circle cx="42" cy="42" r="4" class="sp-c"/><path d="M42 12v18M42 54v18M12 42h18M54 42h18" class="sp-k"/></svg>
+        </div>
+        <div class="vp" id="rollVp" tabindex="0" aria-label="Experience film strip. Use the left and right arrow keys to change frame.">
+          <ol class="trk" id="rollTrk">
+      <li class="frame" style="--fc:#5b2a7a" data-cap="the next frame" data-tags="Web Strategy|Pantheon + Drupal|Google Analytics">
+        <button class="fbtn" type="button" aria-current="true">
+          <span class="fn">01A</span>
+          <span class="fy">From Dec 2026</span>
+          <span class="fr">Associate Director, Web Technology</span>
+        </button>
+        <p class="frame-org">Rutgers University Foundation</p>
+        <p class="frame-desc">Joining the Foundation in December to oversee the web presence of the Rutgers University Foundation and the Rutgers University Alumni Association: websites, event platforms, and giving sites.</p>
       </li>
-      <li class="timeline-item">
-        <span class="timeline-date">2024&ndash;2025</span>
-        <h3>Web Design Internship</h3>
-        <p>Managed a non-profit organization's website.</p>
+      <li class="frame" style="--fc:#4a2a6b" data-cap="the last frame here" data-tags="Drupal|Pantheon|Google Analytics">
+        <button class="fbtn" type="button" aria-current="false">
+          <span class="fn">02A</span>
+          <span class="fy">2025–2026</span>
+          <span class="fr">Website Manager</span>
+        </button>
+        <p class="frame-org">Student Affairs, Rutgers University</p>
+        <p class="frame-desc">Owned the higher-complexity builds across 20+ department sites &mdash; Drupal on Pantheon, with Google Analytics to see how they were used &mdash; and coordinated the interns handling the rest.</p>
       </li>
-      <li class="timeline-item">
-        <span class="timeline-date">2022&ndash;2025</span>
-        <h3>Internship at Rutgers University</h3>
-        <p>Frontend Designer Intern for University Departments' websites.</p>
+      <li class="frame" style="--fc:#5a2a4a" data-cap="with the team" data-tags="Non-profit|Website updates">
+        <button class="fbtn" type="button" aria-current="false">
+          <span class="fn">03A</span>
+          <span class="fy">2024–2025</span>
+          <span class="fr">Web Design Intern</span>
+        </button>
+        <p class="frame-org">YesMiss, Inc.</p>
+        <p class="frame-desc">Part of the non-profit's team: constantly updating the website and working with everyone to keep events and information up to date.</p>
       </li>
-      <li class="timeline-item">
-        <span class="timeline-date">2021&ndash;2022</span>
-        <h3>UI/UX Fellowship</h3>
-        <p>Received a certification for UI/UX design.</p>
+      <li class="frame" style="--fc:#2f2a5c" data-cap="on the migration" data-tags="WordPress|Drupal">
+        <button class="fbtn" type="button" aria-current="false">
+          <span class="fn">04A</span>
+          <span class="fy">2022–2025</span>
+          <span class="fr">Web Design Intern</span>
+        </button>
+        <p class="frame-org">Student Affairs, Rutgers University</p>
+        <p class="frame-desc">Designed, built, and migrated department sites from WordPress to Drupal.</p>
       </li>
-      <li class="timeline-item">
-        <span class="timeline-date">2017&ndash;Present</span>
-        <h3>Freelance</h3>
-        <p>Created websites for select clients.</p>
+      <li class="frame" style="--fc:#2a4a4a" data-cap="learning the craft" data-tags="UI/UX|Case study">
+        <button class="fbtn" type="button" aria-current="false">
+          <span class="fn">05A</span>
+          <span class="fy">2021–2022</span>
+          <span class="fr">UI/UX Fellow</span>
+        </button>
+        <p class="frame-org">Certificate fellowship</p>
+        <p class="frame-desc">Completed a certificate fellowship in UI/UX foundations, culminating in a full app redesign case study.</p>
       </li>
-    </ol>
+      <li class="frame" style="--fc:#6b3a2a" data-cap="the long roll" data-tags="Client sites|Cafe Paris pitch">
+        <button class="fbtn" type="button" aria-current="false">
+          <span class="fn">06A</span>
+          <span class="fy">2017–Now</span>
+          <span class="fr">Freelance Web Designer</span>
+        </button>
+        <p class="frame-org">Independent</p>
+        <p class="frame-desc">Independent client work, from consultation through delivery, across a handful of small-business sites. Latest: a redesign pitch for Cafe Paris in Metuchen.</p>
+      </li>
+          </ol>
+        </div>
+      </div>
+      <div class="roll-ctl">
+        <span class="roll-cnt" id="rollCnt">Frame 01 / 06</span>
+        <div class="roll-btns">
+          <button class="roll-btn" type="button" id="rollPrev" aria-label="Previous frame">&larr;</button>
+          <button class="roll-btn" type="button" id="rollNext" aria-label="Next frame">&rarr;</button>
+        </div>
+      </div>
+      <div class="roll-print" id="rollPrint" aria-live="polite">
+        <div class="pol"><div class="pol-img" id="pImg"></div><p class="pol-cap" id="pCap"></p></div>
+        <div class="pt">
+          <h3 id="pTitle"></h3>
+          <p class="pt-org" id="pOrg"></p>
+          <p class="pt-desc" id="pDesc"></p>
+          <div class="pt-tags" id="pTags"></div>
+        </div>
+      </div>
+    </div>
   </section>
+
+  <div class="divider div-strip" aria-hidden="true"><div class="strip"><b style="--c:#4a2a6b"></b><b style="--c:#2f2a5c"></b><b style="--c:#5a2a4a"></b><b style="--c:#2a4a4a"></b><b style="--c:#6b3a2a"></b><b style="--c:#4a2a6b"></b><b style="--c:#5a2a4a"></b><b style="--c:#2f2a5c"></b><b style="--c:#6b3a2a"></b><b style="--c:#2a4a4a"></b><b style="--c:#4a2a6b"></b><b style="--c:#5a2a4a"></b><b class="blank"></b></div></div>
 
   <!-- CONTACT -->
   <section class="contact" id="contact">
-    <div class="contact-inner">
-      <div class="contact-copy">
-        <p class="eyebrow">Get In Touch</p>
-        <h2>Contact</h2>
-        <p>Get in touch to discuss your web development and design needs. I'm passionate about creating engaging, functional websites that leave a lasting impression.</p>
-        <div class="socials">
-          <a href="https://github.com/anushka02singh" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/anushka-singh-as/" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="contact-head">
+      <p class="eyebrow">Get In Touch</p>
+      <h2>Contact</h2>
+      <p>If something here is relevant to what you're building, I'd like to hear about it. Say it to the camera below, or find me on either platform.</p>
+      <div class="socials">
+        <a href="https://github.com/anushka02singh" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/anushka-singh-as/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="camera" id="camera">
+      <div class="cam-body">
+        <span class="cam-grip" aria-hidden="true"></span>
+        <span class="cam-flash-win" aria-hidden="true"></span>
+        <span class="cam-vf" aria-hidden="true"></span>
+        <span class="cam-brand" aria-hidden="true">Anu-Shot 2000 &middot; 2.0 MP</span>
+        <span class="cam-shutter-bump" aria-hidden="true"></span>
+
+        <div class="lens" id="lens" aria-hidden="true">
+          <div class="lens-ring"><div class="lens-glass"><span class="lens-glint"></span></div></div>
         </div>
+
+        <form class="lcd" id="contactForm" method="post" action="https://formspree.io/f/xnpddwka" data-endpoint="https://formspree.io/f/xnpddwka" novalidate>
+          <div class="lcd-bar"><span><b>&#9679;</b> REC &middot; msg mode</span><span>1/1</span></div>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required maxlength="80" autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required maxlength="120" autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required maxlength="2000"></textarea>
+          </div>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn btn-primary">Snap &amp; Send &#10022;</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="cam-slot" aria-hidden="true">Photo out</div>
       </div>
 
-      <form class="contact-form" id="contactForm">
-        <div class="form-row">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required>
+      <div class="print-wrap" aria-hidden="true">
+        <div class="print">
+          <div class="print-photo">&#10022;</div>
+          <div class="print-caption" id="printCaption">thanks!</div>
         </div>
-        <div class="form-row">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-row">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
-      </form>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <p>&copy; <span id="year"></span> Anushka Singh. Built from scratch with HTML, CSS &amp; JavaScript.</p>
+  <p>&copy; <span id="year"></span> Anushka Singh.</p>
 </footer>
 
 <script src="script.js"></script>
